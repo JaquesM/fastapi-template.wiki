@@ -50,5 +50,6 @@
 
 * ⚗️ [Alembic](https://github.com/JaquesM/fastapi-template/wiki/alembic)
 * ⛩️ [CloudFormation](https://github.com/JaquesM/fastapi-template/wiki/cloudformation)
+* ⚡ [Lambda](https://github.com/JaquesM/fastapi-template/wiki/lambda)
 
 <br />

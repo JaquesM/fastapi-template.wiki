@@ -49,7 +49,17 @@ To activate the environment on Windows:
 
 <br />
 
-### 2.3 Running the Application
+### 2.3 Setting the Environment Variables
+
+To start, rename the `.env.example` file to `.env` and set the variables acording to your project specifications and infrastructure.
+
+<br />
+
+Only the database variables are really required to start testing the application. If you would like to instantiate an RDS on AWS using the cloudformation files provided in this project, follow [this guide](https://github.com/JaquesM/fastapi-template/wiki/deploy).
+
+<br />
+
+### 2.4 Running the Application
 
 After installing the necessary packages and activating the virtual environment, run the following command to start the application:
 
@@ -63,7 +73,7 @@ To test the application, open your browser and check the documentation for one o
 
 <br />
 
-### 2.4 Notes
+### 2.5 Notes
 
 When testing the API locally, please note the following:
 
@@ -71,9 +81,11 @@ When testing the API locally, please note the following:
 
 * For some endpoints requiring complex argument types such as lists or objects, you may need to use tools like Postman.
 
+* To send emails, the application uses AWS SES by default. If there is no AWS profile configured locally on your machine, or if the profile has not access to SES, you won't be able to send emails. For more information about how to set the AWS profile check [here](https://github.com/JaquesM/fastapi-template/wiki/cloudformation#2-aws-cli-configuration) and the email documentation can be found [here](https://github.com/JaquesM/fastapi-template/wiki/email).
+
 <br />
 
-### 2.5 Running via Docker
+### 2.6 Running via Docker
 
 It is also possible to run the application locally using Docker:
 

@@ -15,7 +15,7 @@ graph TD
 
 <br />
 
-To deploy the application on the cloud, first we need to deploy the infrastructure on the cloud. For that we will use **Cloudformation** and the **SAM  CLI**. 
+To deploy the application on the cloud, first we need to deploy the infrastructure on the cloud. For that we will use **Cloudformation** and the **SAM  CLI**. All the infrastructure files can be found on the `/infrastructure` directory on the project root.
 
 ---
 
