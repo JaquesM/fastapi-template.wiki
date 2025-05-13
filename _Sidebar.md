@@ -3,6 +3,7 @@
 * 🏁 [Getting Started](https://github.com/JaquesM/fastapi-template/wiki/getting-started)
 * 🐈‍⬛ [Git Workflow](https://github.com/JaquesM/fastapi-template/wiki/git-workflow)
 * 🚀 [Deploy](https://github.com/JaquesM/fastapi-template/wiki/deploy)
+* 👷 [CI](https://github.com/JaquesM/fastapi-template/wiki/ci)
 
 ***
 

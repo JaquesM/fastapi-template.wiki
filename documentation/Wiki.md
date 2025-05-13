@@ -70,7 +70,7 @@ If you haven’t cloned the submodule yet:
 
 ```bash
 # Clone the main repository with submodules
-git clone --recurse-submodules https://github.com/Visualiza-ai/api.wiki.git
+git clone --recurse-submodules https://github.com/JaquesM/fastapi-template.wiki.git
 
 # Navigate to the Wiki submodule directory
 cd wiki
