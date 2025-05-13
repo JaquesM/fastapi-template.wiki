@@ -30,7 +30,7 @@
 * 📋 [Schemas](https://github.com/JaquesM/fastapi-template/wiki/schemas)
 * ⚠️ [Exceptions](https://github.com/JaquesM/fastapi-template/wiki/exceptions)
 * ✉️ [Emails](https://github.com/JaquesM/fastapi-template/wiki/emails)
-* 🧮 [Metrics](https://github.com/JaquesM/fastapi-template/wiki/metrics)
+* 🧮 [Monitoring](https://github.com/JaquesM/fastapi-template/wiki/monitoring)
 * 🗃️ [Media](https://github.com/JaquesM/fastapi-template/wiki/media)
 * 🐋 [Docker](https://github.com/JaquesM/fastapi-template/wiki/docker)
 * 🧪 [Tests](https://github.com/JaquesM/fastapi-template/wiki/tests)
@@ -42,7 +42,7 @@
 ### Examples (How to?)
 
 * 🔌 [Add Endpoint](https://github.com/JaquesM/fastapi-template/wiki/add-endpoint)
-* 🗽 [New Customer](https://github.com/JaquesM/fastapi-template/wiki/new-customer)
+* 🪧 [Add Table](https://github.com/JaquesM/fastapi-template/wiki/add-table)
 
 ***
 
