@@ -15,9 +15,7 @@
 
 This documentation is a comprehensive guide covering every aspect of the project in detail. Written with young, inexperienced developers in mind, it explains concepts step-by-step as I wished someone had when I first started coding. While some sections might seem basic to more experienced developers, the guide is an excellent blueprint for building a FastAPI project from scratch, following best practices throughout.
 
-Note: For production environments, it's highly recommended to integrate an external authentication provider rather than using the built-in option.
-
-<br />
+**Note**: For production environments, it's highly recommended to integrate an external authentication provider rather than using the built-in option.
 
 ---
 
@@ -40,18 +38,13 @@ Deployed as a serverless application on AWS Lambda with full CI/CD pipelines and
 - **AWS & Cloudformation**: Application Hosting
 - **Github Actions**: Complete CI/CD automation
 
-<br />
-
 ---
 
 <br />
 
 ## How to Use This Documentation
 
-I hope this project is useful to everyone who uses it. The documentation is organized into sections designed to cater to both beginners and more experienced users. To get started, I recommend checking out the [Introduction](https://github.com/Visualiza-ai/api/wiki/getting-started) and the [Project Structure](https://github.com/Visualiza-ai/api/wiki/structure) pages. Once you’ve familiarized yourself with these basics, feel free to explore additional examples and advanced topics.
-
-
-<br />
+I hope this project is useful to everyone who uses it. The documentation is organized into sections designed to cater to both beginners and more experienced users. To get started, I recommend checking out the [Introduction](https://github.com/JaquesM/fastapi-template/wiki/getting-started) and the [Project Structure](https://github.com/JaquesM/fastapi-template/wiki/structure) pages. Once you’ve familiarized yourself with these basics, feel free to explore additional examples and advanced topics.
 
 ---
 
